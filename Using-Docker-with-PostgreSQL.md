@@ -4,7 +4,9 @@ Further information on the official PostgreSQL docker image can be found here:
 
 [PostgreSQL DockerHub Page](https://hub.docker.com/_/postgres/)
 
-`docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -d postgres` //creates a docker container with postgreSQL database server  
+For a quick start run this:
+
+`docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -d postgres` 
 
 ## Setting up PostgreSQL with separate container for data
 
