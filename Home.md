@@ -6,7 +6,7 @@ Welcome to the PostgreSQL wiki!
 
 `docker run --name some-postgres -e POSTGRES_PASSWORD=mysecretpassword -d postgres` //creates a docker container with postgreSQL database server  
 
-## Setting up PostgreSQL with an container for holding data
+## Setting up PostgreSQL with a container for holding data
 
 Create a container called postgres-data that will be hold the database. Run additional containers (postgres-client1 and postgres-client2)that act as clients to the data container. Set these to use the volume (/var_volume1) from the postgres-data container. Use the same base image, postgres, for all the containers.
 
